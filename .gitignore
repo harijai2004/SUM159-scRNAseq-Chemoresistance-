@@ -1,0 +1,11 @@
+data/
+results/
+GitHub_Final_Results/
+GEO_extracted/
+*.tar
+*.rds
+*.RDS
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
